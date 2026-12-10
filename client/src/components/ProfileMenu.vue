@@ -167,10 +167,11 @@ const handleLogout = () => {
   transform: rotate(180deg);
 }
 
+/* Opens upward and left-aligned: the menu sits at the bottom of the sidebar. */
 .dropdown-menu {
   position: absolute;
-  top: calc(100% + 0.5rem);
-  right: 0;
+  bottom: calc(100% + var(--space-2));
+  left: 0;
   min-width: 280px;
   background: white;
   border: 1px solid #e2e8f0;
